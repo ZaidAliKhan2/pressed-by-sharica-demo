@@ -1,3 +1,4 @@
+const BASE = "/pressed-by-sharica-demo/";
 const BUSINESS = "Pressed By Sharica";
 const MESSENGER_USER = "sharica.cole.10";
 const EMAIL = "sharicacole702@gmail.com";
@@ -52,9 +53,13 @@ const select = (selector) => document.querySelector(selector);
 document.querySelectorAll("[data-business]").forEach((element) => {
   element.textContent = BUSINESS;
 });
-if (LOGO_URL.trim()) {
+const logoUrl = LOGO_URL.trim();
+if (logoUrl) {
   const logo = document.createElement("img");
-  logo.src = LOGO_URL.trim();
+  const isExternal = /^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(logoUrl);
+  logo.src = isExternal || logoUrl.startsWith(BASE)
+    ? logoUrl
+    : BASE + logoUrl.replace(/^(?:\/+|\.{1,2}\/)+/, "");
   logo.alt = BUSINESS;
   logo.height = 36;
   select(".brand").replaceChildren(logo);
@@ -112,8 +117,8 @@ for (const item of galleryItems) {
   thumbnail.setAttribute("aria-label", `Enlarge ${caption}`);
 
   const image = document.createElement("img");
-  image.src = `assets/${item.file}.png`;
-  image.srcset = `assets/${item.file}.webp`;
+  image.src = `${BASE}assets/${item.file}.png`;
+  image.srcset = `${BASE}assets/${item.file}.webp`;
   image.alt = item.alt;
   image.loading = "lazy";
   image.decoding = "async";

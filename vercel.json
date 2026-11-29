@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/pressed-by-sharica-demo", "destination": "/index.html" },
+    { "source": "/pressed-by-sharica-demo/:path*", "destination": "/:path*" }
+  ]
+}
