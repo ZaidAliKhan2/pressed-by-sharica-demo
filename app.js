@@ -87,13 +87,14 @@ document.addEventListener("click", (event) => {
 });
 
 const gallery = select("#gallery");
+const idea = select(".idea");
 const lightbox = select("#lightbox");
 const lightboxImage = select("#lightbox-image");
 const lightboxCaption = select("#lightbox-caption");
 
 for (const item of galleryItems) {
   const card = document.createElement("article");
-  card.className = "work-card card";
+  card.className = "work-card";
   card.dataset.group = item.group;
 
   const thumbnail = document.createElement("button");
@@ -110,11 +111,7 @@ for (const item of galleryItems) {
   image.decoding = "async";
   image.width = 540;
   image.height = 540;
-  const zoom = document.createElement("span");
-  zoom.className = "zoom-icon";
-  zoom.setAttribute("aria-hidden", "true");
-  zoom.textContent = "+";
-  thumbnail.append(image, zoom);
+  thumbnail.append(image);
   thumbnail.addEventListener("click", () => {
     lightboxImage.src = image.src;
     lightboxImage.alt = item.alt;
@@ -125,23 +122,18 @@ for (const item of galleryItems) {
   const info = document.createElement("div");
   info.className = "work-info";
   const title = document.createElement("h3");
-  title.textContent = item.caption;
+  title.textContent = caption;
   info.append(title);
-  if (item.color) {
-    const color = document.createElement("p");
-    color.textContent = item.color;
-    info.append(color);
-  }
 
   const order = document.createElement("button");
-  order.className = "button secondary";
+  order.className = "text-link";
   order.type = "button";
   order.dataset.order = item.group === "sets" ? "set" : "adult";
   order.dataset.inspiration = caption;
-  order.textContent = "Order something like this";
+  order.textContent = "Order one like this";
   info.append(order);
   card.append(thumbnail, info);
-  gallery.append(card);
+  gallery.insertBefore(card, idea);
 }
 
 const filterButtons = document.querySelectorAll("[data-filter]");
@@ -152,7 +144,7 @@ filterButtons.forEach((button) => {
       filter.setAttribute("aria-pressed", String(filter === button));
     });
     let visible = 0;
-    for (const card of gallery.children) {
+    for (const card of gallery.querySelectorAll("[data-group]")) {
       card.hidden = selected !== "all" && selected !== card.dataset.group;
       if (!card.hidden) visible++;
     }
@@ -328,15 +320,3 @@ sendText.addEventListener("click", () => {
     || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1) ? "&" : "?";
   window.location.href = `sms:${phoneNumber}${separator}body=${encodeURIComponent(buildMessage())}`;
 });
-
-if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
-  const observer = new IntersectionObserver((entries) => {
-    for (const entry of entries) {
-      if (!entry.isIntersecting) continue;
-      entry.target.classList.add("reveal");
-      observer.unobserve(entry.target);
-    }
-  }, { threshold: 0.1 });
-  document.querySelectorAll(".category, .work-card, .price-board, .order-layout, .idea, .contact-inner")
-    .forEach((element) => observer.observe(element));
-}

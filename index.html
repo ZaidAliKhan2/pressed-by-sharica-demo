@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#110a1d">
+  <meta name="theme-color" content="#faf6f0">
   <meta name="description" content="Explore custom apparel by Pressed By Sharica in LaGrange, Georgia, and build an order request.">
   <title>Pressed By Sharica | Custom Apparel in LaGrange, Georgia</title>
   <link rel="stylesheet" href="styles.css">
@@ -14,7 +14,6 @@
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="#home">
-        <span class="brand-gem" aria-hidden="true"></span>
         <span data-business>Pressed By Sharica</span>
       </a>
       <button class="menu-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
@@ -28,141 +27,118 @@
         <a href="#how-to-order">How to Order</a>
         <a href="#contact">Contact</a>
       </nav>
-      <button class="button primary header-order" type="button" data-order>Start an order</button>
+      <button class="button primary header-order" type="button" data-order>Order</button>
     </div>
   </header>
 
   <main id="main">
-    <section id="home" class="hero">
-      <div class="wrap hero-inner">
-        <div class="hero-copy">
-          <p class="eyebrow"><span aria-hidden="true">◆</span> LaGrange, Georgia</p>
-          <h1>Custom shirts, <em>pressed fresh</em> <span>in LaGrange</span></h1>
-          <p class="subhead">Custom tees, hoodies, and matching sets.</p>
-          <div class="actions">
-            <button class="button primary" type="button" data-order>Start an order</button>
-            <a class="button secondary" href="#our-work">See our work</a>
-          </div>
+    <section id="home" class="wrap section hero">
+      <div class="hero-copy">
+        <h1>Custom tees, hoodies and matching sets, <span>pressed in LaGrange, Georgia.</span></h1>
+        <p>1-2 day turnaround. Custom designs. Youth to 2X+.</p>
+        <div class="actions">
+          <button class="button primary" type="button" data-order>Order now</button>
+          <a class="button secondary" href="#our-work">See our work</a>
         </div>
-        <figure class="hero-art">
-          <span class="sparkle sparkle-one" aria-hidden="true"></span>
-          <span class="sparkle sparkle-two" aria-hidden="true"></span>
-          <span class="sparkle sparkle-three" aria-hidden="true"></span>
-          <span class="hero-heart" aria-hidden="true">♡</span>
-          <div class="art-mat">
-            <img src="assets/stronger-than-the-storm-tee.webp" width="540" height="494" alt="Hot pink Stronger Than the Storm Breast Cancer Awareness tee" fetchpriority="high">
-          </div>
-          <figcaption><span aria-hidden="true">◆</span> Stronger Than the Storm</figcaption>
-        </figure>
-        <p class="trust"><span>1–2 day turnaround</span><b aria-hidden="true">·</b><span>Custom designs</span><b aria-hidden="true">·</b><span>Youth to 2X+</span></p>
+      </div>
+      <div class="hero-photos">
+        <img src="assets/stronger-than-the-storm-tee.webp" width="540" height="494" alt="Stronger Than the Storm breast cancer awareness tee" fetchpriority="high">
+        <img src="assets/taxguru-tee.webp" width="540" height="540" alt="Dark brown tee with a gold TaxGuru logo">
+        <img src="assets/georgia-bulldogs-tee.webp" width="540" height="494" alt="Georgia Bulldogs tee shown from the front and back">
+        <img src="assets/florida-gators-tee.webp" width="540" height="494" alt="Blue Florida Gators tee with an alligator graphic">
       </div>
     </section>
 
-    <section id="what-we-make" class="wrap section">
-      <h2>What we make<span class="heading-gem" aria-hidden="true">✦</span></h2>
-      <div class="category-grid">
-        <article class="category card">
-          <span class="category-icon" aria-hidden="true"><i class="tee-shape"></i></span>
-          <h3>T-Shirts</h3><p>From $15</p>
-          <button class="button secondary" type="button" data-order="youth">Start an order</button>
-        </article>
-        <article class="category card">
-          <span class="category-icon" aria-hidden="true"><i class="hoodie-shape"></i></span>
-          <h3>Hoodies</h3><p>From $40</p>
-          <button class="button secondary" type="button" data-order="hoodie">Start an order</button>
-        </article>
-        <article class="category card">
-          <span class="category-icon" aria-hidden="true"><i class="set-shape"></i></span>
-          <h3>Matching Hoodie + Jogger Sets</h3><p>Message for a quote</p>
-          <button class="button secondary" type="button" data-order="set">Start an order</button>
-        </article>
-        <article class="category card">
-          <span class="category-icon" aria-hidden="true"><i class="purse-shape"></i></span>
-          <h3>Purses &amp; Bows</h3><p>Ask on Messenger</p>
-          <button class="button secondary" type="button" data-order="accessory">Start an order</button>
-        </article>
-      </div>
+    <section id="what-we-make" class="wrap section ruled">
+      <h2>What we make</h2>
+      <ul class="category-list">
+        <li><h3>T-Shirts</h3><p>From $15</p><button class="text-link" type="button" data-order="youth">Order a tee</button></li>
+        <li><h3>Hoodies</h3><p>From $40</p><button class="text-link" type="button" data-order="hoodie">Order a hoodie</button></li>
+        <li><h3>Matching Hoodie + Jogger Sets</h3><p>Message for a quote</p><button class="text-link" type="button" data-order="set">Ask about a set</button></li>
+        <li><h3>Purses &amp; Bows</h3><p>Ask on Messenger</p><button class="text-link" type="button" data-order="accessory">Ask about purses and bows</button></li>
+      </ul>
     </section>
 
-    <section id="our-work" class="gallery-section">
-      <div class="wrap section">
-        <div class="gallery-heading">
+    <section id="our-work" class="wrap section ruled">
+      <h2>Our work</h2>
+      <p class="section-intro">Custom work we've pressed for our customers.</p>
+      <div class="filters" role="group" aria-label="Filter our work">
+        <button class="filter" type="button" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter" type="button" data-filter="tees" aria-pressed="false">Tees</button>
+        <button class="filter" type="button" data-filter="sets" aria-pressed="false">Hoodies and Sets</button>
+      </div>
+      <p class="sr-only" id="gallery-status" role="status"></p>
+      <div class="gallery-grid" id="gallery">
+        <div class="idea">
           <div>
-            <p class="eyebrow"><span aria-hidden="true">◆</span> Our work</p>
-            <h2>Custom work we've pressed for our customers</h2>
+            <h3>Have your own idea?</h3>
+            <p>Send us your design or describe it. We'll press it.</p>
           </div>
-          <div class="filters" role="group" aria-label="Filter our work">
-            <button class="filter" type="button" data-filter="all" aria-pressed="true">All</button>
-            <button class="filter" type="button" data-filter="tees" aria-pressed="false">Tees</button>
-            <button class="filter" type="button" data-filter="sets" aria-pressed="false">Hoodies &amp; Sets</button>
-          </div>
-        </div>
-        <p class="sr-only" id="gallery-status" role="status"></p>
-        <div class="gallery-grid" id="gallery"></div>
-        <div class="idea card">
-          <span class="idea-heart" aria-hidden="true">♡</span>
-          <div><h3>Have your own idea?</h3><p>Send us your design or describe it. We'll press it.</p></div>
-          <button class="button primary" type="button" data-order>Start an order</button>
+          <button class="button idea-button" type="button" data-order>Send us your idea</button>
         </div>
       </div>
     </section>
 
-    <section id="prices" class="wrap section">
-      <h2>Prices<span class="heading-gem" aria-hidden="true">✦</span></h2>
-      <div class="price-board card">
-        <dl class="price-grid">
+    <section id="prices" class="price-band">
+      <div class="wrap section">
+        <h2>Prices</h2>
+        <dl class="price-list">
           <div><dt>Youth</dt><dd>$15</dd></div>
           <div><dt>Adult Small–X-Large</dt><dd>$20</dd></div>
           <div><dt>2X and Up</dt><dd>$25</dd></div>
           <div><dt>Hoodies</dt><dd>$40</dd></div>
         </dl>
-        <div class="price-extras"><strong>Add-ons</strong><span>Long Sleeve <b>+$5</b></span><span>Back print <b>+$5</b></span></div>
+        <h3 class="add-ons-heading">Add-ons</h3>
+        <dl class="price-list">
+          <div><dt>Long Sleeve</dt><dd>+$5</dd></div>
+          <div><dt>Back print</dt><dd>+$5</dd></div>
+        </dl>
       </div>
     </section>
 
-    <section id="how-to-order" class="wrap section order-section">
-      <h2>How to order<span class="heading-gem" aria-hidden="true">✦</span></h2>
-      <div class="order-layout">
-        <ol class="steps">
-          <li><span aria-hidden="true">1</span>Pick a category or a look from our work</li>
-          <li><span aria-hidden="true">2</span>Fill the order builder</li>
-          <li><span aria-hidden="true">3</span>Send it on Messenger or email</li>
-          <li><span aria-hidden="true">4</span>Approve your design and pay upfront</li>
-        </ol>
-        <article class="rules card">
-          <h3><span aria-hidden="true">♡</span> Shop rules</h3>
-          <ul>
-            <li>All payments are due upfront.</li>
-            <li>Allow 1–2 days for completion; large orders may take longer.</li>
-            <li>Double-check all details before approving. Changes cannot be made once the design is pressed.</li>
-            <li>If there's a problem with your order, let me know so I can make it right.</li>
-          </ul>
-        </article>
-      </div>
+    <section id="order-rules" class="wrap section">
+      <h2>Order rules</h2>
+      <ol class="rules">
+        <li>All payments are due upfront.</li>
+        <li>Allow 1–2 days for completion; large orders may take longer.</li>
+        <li>Double-check all details before approving. Changes cannot be made once the design is pressed.</li>
+        <li>If there's a problem with your order, let me know so I can make it right.</li>
+      </ol>
     </section>
 
-    <section id="contact" class="contact-section">
-      <div class="wrap section contact-inner">
-        <div><h2>Contact<span class="heading-gem" aria-hidden="true">✦</span></h2><p>LaGrange, Georgia</p></div>
-        <div class="actions">
-          <a id="contact-messenger" class="button primary" target="_blank" rel="noopener noreferrer">Messenger</a>
-          <a id="contact-email" class="button secondary">Email</a>
-        </div>
+    <section id="how-to-order" class="wrap section ruled">
+      <h2>How to order</h2>
+      <ol class="steps" role="list">
+        <li><span aria-hidden="true">1</span>Pick a category or a look from our work</li>
+        <li><span aria-hidden="true">2</span>Fill the order builder</li>
+        <li><span aria-hidden="true">3</span>Send it on Messenger or email</li>
+        <li><span aria-hidden="true">4</span>Approve your design and pay upfront</li>
+      </ol>
+    </section>
+
+    <section id="contact" class="wrap section ruled">
+      <h2>Contact</h2>
+      <p class="section-intro">LaGrange, Georgia</p>
+      <div class="actions">
+        <a id="contact-messenger" class="button primary" target="_blank" rel="noopener noreferrer">Message on Messenger</a>
+        <a id="contact-email" class="button secondary">Send an email</a>
       </div>
     </section>
   </main>
 
-  <footer class="wrap footer">
-    <p>Sample page by Auroveon · <a href="https://auroveon.com">auroveon.com</a></p>
-    <span class="ribbon">Sample preview for <span data-business>Pressed By Sharica</span></span>
+  <footer class="site-footer">
+    <div class="wrap footer">
+      <p>Sample page by Auroveon - <a href="https://auroveon.com">auroveon.com</a></p>
+      <small>Sample preview for <span data-business>Pressed By Sharica</span></small>
+    </div>
   </footer>
-  <button class="button primary floating-order" type="button" data-order><span aria-hidden="true">✦</span> Order</button>
+  <button class="button primary floating-order" type="button" data-order>Order</button>
 
   <dialog id="order-dialog" class="order-dialog" aria-labelledby="order-title">
     <div class="dialog-content">
       <header class="dialog-header">
-        <h2 id="order-title">Start an order</h2>
-        <button class="icon-button dialog-close" type="button" aria-label="Close order builder" data-close>×</button>
+        <h2 id="order-title">Build your order</h2>
+        <button class="button secondary dialog-close" type="button" aria-label="Close order builder" data-close>Close</button>
       </header>
       <form id="order-form">
         <div class="form-grid">
@@ -204,8 +180,8 @@
   </dialog>
 
   <dialog id="lightbox" class="lightbox" aria-labelledby="lightbox-caption">
+    <div class="lightbox-bar"><button class="button secondary lightbox-close" type="button" aria-label="Close enlarged image" data-close autofocus>Close</button></div>
     <figure>
-      <button class="icon-button lightbox-close" type="button" aria-label="Close enlarged image" data-close autofocus>×</button>
       <img id="lightbox-image" alt="">
       <figcaption id="lightbox-caption"></figcaption>
     </figure>
