@@ -2,6 +2,7 @@ const BUSINESS = "Pressed By Sharica";
 const MESSENGER_USER = "sharica.cole.10";
 const EMAIL = "sharicacole702@gmail.com";
 const PHONE = "";
+const LOGO_URL = "";
 
 const messengerUrl = `https://m.me/${encodeURIComponent(MESSENGER_USER)}`;
 const phoneNumber = PHONE.trim();
@@ -51,6 +52,13 @@ const select = (selector) => document.querySelector(selector);
 document.querySelectorAll("[data-business]").forEach((element) => {
   element.textContent = BUSINESS;
 });
+if (LOGO_URL.trim()) {
+  const logo = document.createElement("img");
+  logo.src = LOGO_URL.trim();
+  logo.alt = BUSINESS;
+  logo.height = 36;
+  select(".brand").replaceChildren(logo);
+}
 document.title = `${BUSINESS} | Custom Apparel in LaGrange, Georgia`;
 select("#contact-messenger").href = messengerUrl;
 select("#copy-chat").href = messengerUrl;
@@ -100,7 +108,7 @@ for (const item of galleryItems) {
   const thumbnail = document.createElement("button");
   thumbnail.className = "image-button";
   thumbnail.type = "button";
-  const caption = item.color ? `${item.caption} — ${item.color}` : item.caption;
+  const caption = item.color ? `${item.caption} - ${item.color}` : item.caption;
   thumbnail.setAttribute("aria-label", `Enlarge ${caption}`);
 
   const image = document.createElement("img");
@@ -129,7 +137,7 @@ for (const item of galleryItems) {
   order.className = "text-link";
   order.type = "button";
   order.dataset.order = item.group === "sets" ? "set" : "adult";
-  order.dataset.inspiration = caption;
+  order.dataset.inspiration = item.color ? `${item.caption} — ${item.color}` : caption;
   order.textContent = "Order one like this";
   info.append(order);
   card.append(thumbnail, info);

@@ -21,7 +21,6 @@
       </button>
       <nav id="site-nav" aria-label="Main navigation">
         <a href="#home">Home</a>
-        <a href="#what-we-make">What We Make</a>
         <a href="#our-work">Our Work</a>
         <a href="#prices">Prices</a>
         <a href="#how-to-order">How to Order</a>
@@ -42,24 +41,14 @@
         </div>
       </div>
       <div class="hero-photos">
-        <img src="assets/stronger-than-the-storm-tee.webp" width="540" height="494" alt="Stronger Than the Storm breast cancer awareness tee" fetchpriority="high">
-        <img src="assets/taxguru-tee.webp" width="540" height="540" alt="Dark brown tee with a gold TaxGuru logo">
-        <img src="assets/georgia-bulldogs-tee.webp" width="540" height="494" alt="Georgia Bulldogs tee shown from the front and back">
-        <img src="assets/florida-gators-tee.webp" width="540" height="494" alt="Blue Florida Gators tee with an alligator graphic">
+        <div class="hero-mat"><img src="assets/stronger-than-the-storm-tee.webp" width="540" height="494" alt="Stronger Than the Storm breast cancer awareness tee" fetchpriority="high"></div>
+        <div class="hero-mat"><img src="assets/taxguru-tee.webp" width="540" height="540" alt="Dark brown tee with a gold TaxGuru logo"></div>
+        <div class="hero-mat"><img src="assets/georgia-bulldogs-tee.webp" width="540" height="494" alt="Georgia Bulldogs tee shown from the front and back"></div>
+        <div class="hero-mat"><img src="assets/florida-gators-tee.webp" width="540" height="494" alt="Blue Florida Gators tee with an alligator graphic"></div>
       </div>
     </section>
 
-    <section id="what-we-make" class="wrap section ruled">
-      <h2>What we make</h2>
-      <ul class="category-list">
-        <li><h3>T-Shirts</h3><p>From $15</p><button class="text-link" type="button" data-order="youth">Order a tee</button></li>
-        <li><h3>Hoodies</h3><p>From $40</p><button class="text-link" type="button" data-order="hoodie">Order a hoodie</button></li>
-        <li><h3>Matching Hoodie + Jogger Sets</h3><p>Message for a quote</p><button class="text-link" type="button" data-order="set">Ask about a set</button></li>
-        <li><h3>Purses &amp; Bows</h3><p>Ask on Messenger</p><button class="text-link" type="button" data-order="accessory">Ask about purses and bows</button></li>
-      </ul>
-    </section>
-
-    <section id="our-work" class="wrap section ruled">
+    <section id="our-work" class="wrap section">
       <h2>Our work</h2>
       <p class="section-intro">Custom work we've pressed for our customers.</p>
       <div class="filters" role="group" aria-label="Filter our work">
@@ -80,33 +69,42 @@
     </section>
 
     <section id="prices" class="price-band">
-      <div class="wrap section">
-        <h2>Prices</h2>
-        <dl class="price-list">
-          <div><dt>Youth</dt><dd>$15</dd></div>
-          <div><dt>Adult Small–X-Large</dt><dd>$20</dd></div>
-          <div><dt>2X and Up</dt><dd>$25</dd></div>
-          <div><dt>Hoodies</dt><dd>$40</dd></div>
-        </dl>
-        <h3 class="add-ons-heading">Add-ons</h3>
-        <dl class="price-list">
-          <div><dt>Long Sleeve</dt><dd>+$5</dd></div>
-          <div><dt>Back print</dt><dd>+$5</dd></div>
-        </dl>
+      <div class="wrap section price-layout">
+        <div>
+          <h2>Prices</h2>
+          <dl class="price-list">
+            <div><dt><button class="text-link price-order" type="button" data-order="youth" aria-label="Youth: order a tee">Youth</button></dt><dd>$15</dd></div>
+            <div><dt>Adult Small–X-Large</dt><dd>$20</dd></div>
+            <div><dt>2X and Up</dt><dd>$25</dd></div>
+            <div><dt><button class="text-link price-order" type="button" data-order="hoodie" aria-label="Hoodies: order a hoodie">Hoodies</button></dt><dd>$40</dd></div>
+            <div class="quote-row">
+              <dt>Matching hoodie + jogger sets:</dt>
+              <dd><button class="text-link" type="button" data-order="set">message for a quote</button></dd>
+            </div>
+            <div class="quote-row">
+              <dt>Purses &amp; bows:</dt>
+              <dd><button class="text-link" type="button" data-order="accessory">ask on Messenger</button></dd>
+            </div>
+          </dl>
+          <h3 class="add-ons-heading">Add-ons</h3>
+          <dl class="price-list">
+            <div><dt>Long Sleeve</dt><dd>+$5</dd></div>
+            <div><dt>Back print</dt><dd>+$5</dd></div>
+          </dl>
+        </div>
+        <div id="order-rules">
+          <h2>Order rules</h2>
+          <ol class="rules">
+            <li>All payments are due upfront.</li>
+            <li>Allow 1–2 days for completion; large orders may take longer.</li>
+            <li>Double-check all details before approving. Changes cannot be made once the design is pressed.</li>
+            <li>If there's a problem with your order, let me know so I can make it right.</li>
+          </ol>
+        </div>
       </div>
     </section>
 
-    <section id="order-rules" class="wrap section">
-      <h2>Order rules</h2>
-      <ol class="rules">
-        <li>All payments are due upfront.</li>
-        <li>Allow 1–2 days for completion; large orders may take longer.</li>
-        <li>Double-check all details before approving. Changes cannot be made once the design is pressed.</li>
-        <li>If there's a problem with your order, let me know so I can make it right.</li>
-      </ol>
-    </section>
-
-    <section id="how-to-order" class="wrap section ruled">
+    <section id="how-to-order" class="wrap section">
       <h2>How to order</h2>
       <ol class="steps" role="list">
         <li><span aria-hidden="true">1</span>Pick a category or a look from our work</li>
@@ -116,7 +114,7 @@
       </ol>
     </section>
 
-    <section id="contact" class="wrap section ruled">
+    <section id="contact" class="wrap section">
       <h2>Contact</h2>
       <p class="section-intro">LaGrange, Georgia</p>
       <div class="actions">
